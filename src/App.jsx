@@ -64,7 +64,7 @@ export default function App() {
           ))}
         </div>
 
-        <div className="content">
+        <div className="content" key={activeTab}>
           <TabComponent />
         </div>
       </div>
